@@ -1,0 +1,23 @@
+
+### Set up
+```
+setwd("~/Documents/Tools/RStudio/folder_names”)
+library(tidyverse)
+dataset <- read.csv("~Documents/Tools/RStudio/subfolders/filename.csv")
+```
+
+### Make a ggplot
+```
+plot1 <- ggplot(dataset) + 
+	 viz_function(aes(x = variable,
+			 y = variable,
+			 group = variable,
+                         size = variable,
+                         fill = variable) +
+         expand_limits(x  = c(min, max) , y = c(min, max)) +
+         scale_y_continuous(breaks = ...) +
+         geom_abline(linetype = …, size = …) +
+         labs(title = "...", x = "...", y = "...") +
+         theme() +
+         ggsave("plot1.filetype")
+```

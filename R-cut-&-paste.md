@@ -21,3 +21,8 @@ plot1 <- ggplot(dataset) +
          theme() +
          ggsave("plot1.filetype")
 ```
+
+### Rotate labels 45 degrees
+```	
+theme(axis.text.x=element_text(angle=45))
+```

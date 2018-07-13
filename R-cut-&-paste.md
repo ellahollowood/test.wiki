@@ -6,7 +6,7 @@ library(tidyverse)
 dataset <- read.csv("~Documents/Tools/RStudio/subfolders/filename.csv")
 ```
 
-### Make a ggplot
+### Viz with a ggplot
 ```
 plot1 <- ggplot(dataset) + 
 	 viz_function(aes(x = variable,

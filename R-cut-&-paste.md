@@ -1,4 +1,4 @@
-
+# Useful code 
 ### Set up
 ```
 setwd("~/Documents/Tools/RStudio/folder_names”)
@@ -26,3 +26,10 @@ plot1 <- ggplot(dataset) +
 ```	
 theme(axis.text.x=element_text(angle=45))
 ```
+
+### Specify order in a legend
+First create a factor:
+```	
+dataset$newcolumn <- factor(dataset$column,  levels = c(“item1”, “item2”) , ordered = TRUE)
+```	
+...Then in ggplot() aesthetic mappings, use this new column, rather than the pre-existing one.
